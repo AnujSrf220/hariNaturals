@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-  <link rel="icon" type="image/jpeg" href="favicon.jpg">
+  <link rel="icon" type="image/jpeg" sizes="512x512" href="favicon.jpg?v=2">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -16,10 +16,28 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Hari Naturals",
-      "alternateName": "HariNaturals",
-      "url": "https://harinaturals.in/"
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://harinaturals.in/#organization",
+          "name": "Hari Naturals",
+          "url": "https://harinaturals.in/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://harinaturals.in/favicon.jpg"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://harinaturals.in/#website",
+          "url": "https://harinaturals.in/",
+          "name": "Hari Naturals",
+          "publisher": {
+            "@id": "https://harinaturals.in/#organization"
+          },
+          "inLanguage": "en"
+        }
+      ]
     }
   </script>
 
